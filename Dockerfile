@@ -1,4 +1,4 @@
-ROM nginx:alpine
+fROM nginx:alpine
 
 COPY . /usr/share/nginx/html
 
